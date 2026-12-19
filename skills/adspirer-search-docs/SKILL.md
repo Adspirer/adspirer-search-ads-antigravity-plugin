@@ -29,6 +29,9 @@ do — are answered from the documentation, never from memory. Pricing and limit
 "Is my advertising account connected?" is `get_connections_status`. Use them when exposed by this connector. Use the tool for
 anything about *this* user's account; use the docs for how the product works.
 
+A problem to report, a feature request, or "what happened to my report?" is not a docs question
+either: use `report_issue_to_adspirer` or `my_adspirer_issues` (see adspirer-search-mcp).
+
 ## Never quote a price from memory
 
 Tiers, prices, included tool calls, and overage rates change often. **No price is written into

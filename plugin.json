@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "adspirer-search-ads",
   "displayName": "Adspirer Search Ads",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Run Google Ads and Microsoft Advertising: research keywords, cut wasted spend, manage bids and budgets. Campaigns start paused; changes need your approval.",
   "category": "Productivity",
   "logo": "assets/logo.svg",
